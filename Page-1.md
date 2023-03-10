@@ -27,7 +27,9 @@
 
 [Football Fusion 2](https://www.roblox.com/games/8204899140/Football-Fusion-2): :heavy_check_mark:
 
-[Speed Run 4](https://www.roblox.com/games/183364845/Speed-Run-4): :heavy_check_mark:
+[Speed Run 4](https://www.roblox.com/games/183364845/Speed-Run-4): :+1:
+
+- On X11 only, completing a level with shift lock on may cause the cursor to move out of position. This is most likely a WINE issue and is easily remedied by re-toggling shift lock.
 
 [Sword Fighters Simulator](https://www.roblox.com/games/11040063484/Sword-Fighters-Simulator): :heavy_check_mark:
 
@@ -52,3 +54,25 @@
 [Theme Park Tycoon 2](https://www.roblox.com/games/69184822/Theme-Park-Tycoon-2): :+1:
 
 - The game's own graphics settings can mess with WINE.
+
+[Barry's Prison Run](https://www.roblox.com/games/8712817601/BARRYS-PRISON-RUN-HAPPY-NEW-YEAR-Obby): :heavy_check_mark:
+
+[Grumpy Gran](https://www.roblox.com/games/9372570969/GRUMPY-GRAN-SCARY-OBBY): :+1:
+
+- Occasional frame drops for some time are possible.
+
+[Gacha Online](https://www.roblox.com/games/5289509545/Gacha-Online): :heavy_check_mark:
+
+[Funky Friday](https://www.roblox.com/games/6447798030/XMAS-Event-Funky-Friday): :heavy_check_mark:
+
+[Great School Breakout](https://www.roblox.com/games/9099326192/GREAT-SCHOOL-BREAKOUT-First-Person-Obby): :heavy_check_mark:
+
+[Restaurant Tycoon 2](https://www.roblox.com/games/3398014311/CAFE-UPDATE-Restaurant-Tycoon-2): :+1:
+
+- FPS may be lower than usual when focusing on a larger number of NPCs.
+
+[Spray Paint](https://www.roblox.com/games/5991163185/Spray-Paint): :heavy_check_mark:
+
+[Catalog Avatar Creator](https://www.roblox.com/games/7041939546/Catalog-Avatar-Creator): :heavy_check_mark:
+
+[Maple Hospital](https://www.roblox.com/games/8704997000/Maple-Hospital-AMPUTEE): :heavy_check_mark:
